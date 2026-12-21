@@ -1,0 +1,16 @@
+# dataset (large, downloaded separately)
+data/
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
